@@ -1,0 +1,22 @@
+{
+  "name": "expo-doctor-pinned-deps-repro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "doctor": "pnpx expo-doctor"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "7.15.11",
+    "@react-navigation/native": "7.2.2",
+    "expo": "54.0.34",
+    "expo-constants": "18.0.13",
+    "expo-linking": "8.0.12",
+    "expo-router": "6.0.23",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-screens": "4.16.0",
+    "react-native-safe-area-context": "5.6.2"
+  }
+}
